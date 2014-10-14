@@ -2,7 +2,7 @@
 [Documentation for use git](http://git-scm.com/documentation)
 
 # Pull requests
-We don't accept pull requests without picture of a cat. thx
+We don't accept pull requests without picture of cat. thx
 
 # Workflow
 We follow git workflow describe [here](http://nvie.com/posts/a-successful-git-branching-model/).
