@@ -187,8 +187,8 @@ public class JSONFactory extends AbstractFactory {
 ### HelloParser
 ```JAVA
 public interface HelloParser {
-    public Hello read(InputStream data) throws IOException;
-    public OutputStream write(Hello data) throws IOException;
+    public Hello read(String data) throws IOException;
+    public String write(Hello data) throws IOException;
 }
 ```
 
@@ -198,13 +198,13 @@ public class HelloParserJSON implements HelloParser {
     private ObjectMapper mapper = new ObjectMapper();   
  
     @Override
-    public Hello read(InputStream data) throws IOException {
+    public Hello read(String data) throws IOException {
         return mapper.readValue(data,Hello.class);
     }
     
     @Override
-    public OutputStream write(Hello data) throws IOException {
-        OutputStream out = new OutputStream();      
+    public String write(Hello data) throws IOException {
+        String out = new OutputStream();      
         mapper.write(out, data);
         return out;
     }
